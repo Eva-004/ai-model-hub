@@ -1,6 +1,9 @@
 import './App.css'
 import Banner from './Components/Banner/Banner'
+import Footer from './Components/Footer/Footer'
 import NavBar from './Components/NavBar/NavBar'
+
+
 
 function App() {
 
@@ -8,6 +11,7 @@ function App() {
     <>
     <NavBar></NavBar>
     <Banner></Banner>
+    <Footer></Footer>
     </>
   )
 }

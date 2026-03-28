@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Versatile AI assistant for writing, research, coding,\nand creative tasks with multimodal capabilities.",
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Claude",
+    "description": "Powerful AI for complex reasoning, long-form writing,\nand safe, high-quality task automation.",
+    "price": 20,
+    "image": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2Flogos%2Fclaude-logo.svg&w=384&q=75",
+    "status": "popular"
+  },
+  {
+    "id": 3,
+    "title": "Google Gemini",
+    "description": "Multimodal AI integrated with Google ecosystem for\nresearch, image generation, and productivity.",
+    "price": 0,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Google_Gemini_logo.svg/1024px-Google_Gemini_logo.svg.png",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Grok",
+    "description": "Helpful and maximally truthful AI with real-time\nknowledge, built by xAI for curious minds.",
+    "price": 0,
+    "image": "https://pbs.twimg.com/profile_images/1834491450912002048/0fO8jPqO_400x400.jpg",
+    "status": "favourite"
+  },
+  {
+    "id": 5,
+    "title": "Midjourney",
+    "description": "Leading AI art generator known for stunning,\nartistic and high-quality image creation.",
+    "price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Midjourney_Logo.svg/1024px-Midjourney_Logo.svg.png",
+    "status": "mostwanted"
+  },
+  {
+    "id": 6,
+    "title": "ElevenLabs",
+    "description": "Realistic AI voice synthesis and cloning with\nexpressive emotions and multiple languages.",
+    "price": 5,
+    "image": "https://elevenlabs.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Felevenlabs-logo.5b3e3b0e.svg&w=384&q=75",
+    "status": "popular"
+  },
+  {
+    "id": 7,
+    "title": "GitHub Copilot",
+    "description": "AI pair programmer that suggests code in real-time,\nboosting developer productivity across IDEs.",
+    "price": 10,
+    "image": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+    "status": "popular"
+  },
+  {
+    "id": 8,
+    "title": "Cursor",
+    "description": "AI-first code editor that accelerates software\ndevelopment with powerful agentic features.",
+    "price": 20,
+    "image": "https://cursor.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcursor-logo.5b3e3b0e.svg&w=384&q=75",
+    "status": "mostwanted"
+  },
+  {
+    "id": 9,
+    "title": "Perplexity",
+    "description": "AI-powered search engine that delivers accurate,\ncited answers with real-time web access.",
+    "price": 0,
+    "image": "https://www.perplexity.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fperplexity-logo.5b3e3b0e.svg&w=384&q=75",
+    "status": "favourite"
+  },
+  {
+    "id": 10,
+    "title": "Notion AI",
+    "description": "Smart workspace assistant for summarizing,\nwriting, and organizing notes and projects.",
+    "price": 0,
+    "image": "https://www.notion.so/images/logo/logo-on-dark.svg",
+    "status": "popular"
+  }
+]
